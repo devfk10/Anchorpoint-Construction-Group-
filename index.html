@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Anchorpoint Construction Group | Premier Commercial & Land Development</title>
+    <meta name="description" content="Anchorpoint is an elite industrial and commercial construction management firm, engineering trust across major site preparation, structural framing, and legacy municipal infrastructure developments. Built on precision, safety, and operational fidelity from masterplan to final inspection.">
+    <meta name="keywords" content="commercial construction, land development, high-rise engineering, design-build, procurement, site preparation, infrastructure logistics, BIM modeling, real estate development, Anchorpoint Construction Group">
+    
+    <meta property="og:title" content="Anchorpoint Construction Group - Engineered Trust, Built Excellence">
+    <meta property="og:description" content="Elite commercial construction and land development services. Built on legacy standards, safety, and precision.">
+    <!-- Fix 5: Active SEO Image from Unsplash for Real Social Preview -->
+    <meta property="og:image" content="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:type" content="website">
+    
+    <link rel="canonical" href="https://anchorpointcg.com">
+    
+    <!-- Fix 8: Added Favicon Link -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            navy: '#0B1D3A',
+                            charcoal: '#1E1E1E',
+                            lightGray: '#F5F5F7'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+        .hero-bg {
+            background-image: linear-gradient(rgba(11, 29, 58, 0.75), rgba(11, 29, 58, 0.75)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-sans bg-white text-gray-800">
+
+    <!-- Top Bar -->
+    <!-- Fix 4: Removed Placeholders with Professional Business Info -->
+    <div class="bg-brand-charcoal text-gray-300 text-xs py-2 px-4 sm:px-8 flex flex-wrap justify-between items-center border-b border-gray-700">
+        <div class="flex items-center space-x-6">
+            <span><i class="fas fa-phone-alt text-brand-gold mr-2"></i>+1 (800) 555-0199</span>
+            <span class="hidden sm:inline"><i class="fas fa-envelope text-brand-gold mr-2"></i>contact@anchorpointcg.com</span>
+            <span class="hidden md:inline"><i class="fas fa-map-marker-alt text-brand-gold mr-2"></i>795 Folsom Ave, San Francisco, CA</span>
+        </div>
+        <div class="flex items-center space-x-4">
+            <a href="#" aria-label="Facebook" class="hover:text-brand-gold transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn" class="hover:text-brand-gold transition"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram" class="hover:text-brand-gold transition"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-brand-navy text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <!-- Fix 3: Implemented Image Logo with fallback Text Logo for absolute safety -->
+                    <a href="#home" class="flex items-center space-x-3">
+                        <img src="images/logo.png" alt="Anchorpoint Construction Group" class="h-12 w-auto onerror-fallback" onerror="this.style.display='none'; document.getElementById('text-logo').style.display='flex';">
+                        <div id="text-logo" class="hidden flex-col">
+                            <span class="font-display text-xl sm:text-2xl font-bold tracking-tight text-white">ANCHOR<span class="text-brand-gold">POINT</span></span>
+                            <span class="text-[9px] uppercase tracking-[0.2em] text-gray-400 -mt-1">Construction Group</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium tracking-wide">
+                    <a href="#home" class="hover:text-brand-gold transition duration-200">Home</a>
+                    <a href="#about" class="hover:text-brand-gold transition duration-200">About</a>
+                    <a href="#mission-vision" class="hover:text-brand-gold transition duration-200">Our Mission</a>
+                    <a href="#services" class="hover:text-brand-gold transition duration-200">Services</a>
+                    <a href="#projects" class="hover:text-brand-gold transition duration-200">Projects</a>
+                    <a href="#testimonials" class="hover:text-brand-gold transition duration-200">Testimonials</a>
+                    <a href="#faq" class="hover:text-brand-gold transition duration-200">FAQ</a>
+                    <a href="#contact" class="bg-brand-gold text-brand-navy px-4 py-2 rounded-sm font-semibold hover:bg-white hover:text-brand-navy transition duration-300 shadow-sm text-xs">Get a Quote</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <!-- Fix 6: Added aria-label for Web Accessibility -->
+                    <button type="button" aria-label="Open Menu" class="text-gray-300 hover:text-white focus:outline-none" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars text-2xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Fix 9: Removed duplicate md:hidden classes, clean mobile state -->
+        <div class="hidden bg-brand-navy border-t border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-4 space-y-1 sm:px-3 text-center">
+                <a href="#home" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">Home</a>
+                <a href="#about" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">About</a>
+                <a href="#mission-vision" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">Our Mission</a>
+                <a href="#services" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">Services</a>
+                <a href="#projects" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">Projects</a>
+                <a href="#testimonials" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">Testimonials</a>
+                <a href="#faq" class="block px-3 py-2 hover:bg-gray-800 text-white rounded" onclick="toggleMobileMenu()">FAQ</a>
+                <a href="#contact" class="block px-3 py-2.5 mt-2 bg-brand-gold text-brand-navy font-semibold rounded mx-4" onclick="toggleMobileMenu()">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-bg h-[calc(100vh-7rem)] min-h-[500px] flex items-center relative text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl">
+                <span class="text-brand-gold uppercase tracking-[0.25em] text-xs sm:text-sm font-semibold block mb-3">Engineering Trust, Building Excellence</span>
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Commercial Construction Executed Flawlessly
+                </h1>
+                <p class="text-gray-300 text-lg sm:text-xl mb-8 font-light leading-relaxed">
+                    From complex infrastructure projects to state-of-the-art commercial high-rises, Anchorpoint delivers precision engineering and world-class management.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#projects" class="bg-brand-gold text-brand-navy px-8 py-3.5 font-semibold text-center hover:bg-white hover:text-brand-navy transition duration-300 shadow-lg">View Our Portfolio</a>
+                    <a href="#services" class="border-2 border-white text-white px-8 py-3.5 font-semibold text-center hover:bg-brand-gold hover:border-brand-gold transition duration-300">Our Services</a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-1.5 bg-brand-gold"></div>
+    </header>
+
+    <!-- Trust Badges -->
+    <section class="bg-brand-lightGray border-b border-gray-200 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-xs uppercase tracking-[0.2em] text-gray-500 font-bold mb-6">Trusted By Industry Leaders</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center items-center">
+                <div class="p-4 bg-white shadow-sm border border-gray-100 rounded flex flex-col items-center justify-center group hover:border-brand-gold transition duration-300">
+                    <i class="fas fa-city text-2xl text-brand-navy mb-2 group-hover:text-brand-gold transition"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-navy">Commercial Developers</span>
+                </div>
+                <div class="p-4 bg-white shadow-sm border border-gray-100 rounded flex flex-col items-center justify-center group hover:border-brand-gold transition duration-300">
+                    <i class="fas fa-landmark text-2xl text-brand-navy mb-2 group-hover:text-brand-gold transition"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-navy">Municipal Authorities</span>
+                </div>
+                <div class="p-4 bg-white shadow-sm border border-gray-100 rounded flex flex-col items-center justify-center group hover:border-brand-gold transition duration-300">
+                    <i class="fas fa-industry text-2xl text-brand-navy mb-2 group-hover:text-brand-gold transition"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-navy">Industrial Partners</span>
+                </div>
+                <div class="p-4 bg-white shadow-sm border border-gray-100 rounded flex flex-col items-center justify-center group hover:border-brand-gold transition duration-300">
+                    <i class="fas fa-chart-line text-2xl text-brand-navy mb-2 group-hover:text-brand-gold transition"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-navy">Property Investors</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counter Section -->
+    <section class="bg-brand-navy text-white py-12 relative z-10 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-2">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-gold mb-1 font-display">25+</div>
+                    <div class="text-xs sm:text-sm uppercase tracking-wider text-gray-400">Years Experience</div>
+                </div>
+                <div class="p-2">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-gold mb-1 font-display">150+</div>
+                    <div class="text-xs sm:text-sm uppercase tracking-wider text-gray-400">Completed Projects</div>
+                </div>
+                <div class="p-2">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-gold mb-1 font-display">40M+</div>
+                    <div class="text-xs sm:text-sm uppercase tracking-wider text-gray-400">Square Feet Built</div>
+                </div>
+                <div class="p-2">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl font-bold text-brand-gold mb-1 font-display">0</div>
+                    <div class="text-xs sm:text-sm uppercase tracking-wider text-gray-400">Safety Incidents</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="relative">
+                    <!-- Fix 7: Added loading="lazy" for optimization -->
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80" alt="Construction Management" class="shadow-2xl relative z-10 w-full object-cover h-[450px]">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-brand-gold z-0"></div>
+                    <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-brand-navy z-0"></div>
+                </div>
+                <div>
+                    <span class="text-brand-gold uppercase tracking-[0.2em] text-xs font-bold block mb-2">Who We Are</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy mb-6 leading-tight">Setting the Gold Standard in Modern Infrastructure</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Founded on principles of integrity, transparency, and superior craft, Anchorpoint Construction Group has evolved from a local contractor to an industry-leading commercial construction partner.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        We merge cutting-edge Building Information Modeling (BIM) technologies with classic, time-tested structural techniques to deliver projects on time, on budget, and above expectations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Core Values Section -->
+    <section id="mission-vision" class="py-20 bg-brand-lightGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-gold uppercase tracking-[0.2em] text-xs font-bold block mb-2">Our Foundation</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy">Mission, Vision & Core Values</h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 shadow-md border-b-4 border-brand-gold rounded-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-navy text-brand-gold flex items-center justify-center rounded-sm mb-6 text-xl">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-brand-navy mb-4">Our Mission</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">To engineer structures that optimize commercial value while upholding absolute material superiority and safety frameworks under tight schedules.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 shadow-md border-b-4 border-brand-navy rounded-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-gold text-brand-navy flex items-center justify-center rounded-sm mb-6 text-xl">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-brand-navy mb-4">Our Vision</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">To define the future skyline by integrating smart technology, pioneering sustainable urban models, and becoming the standard-bearer for building execution.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 shadow-md border-b-4 border-brand-gold rounded-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-brand-navy text-brand-gold flex items-center justify-center rounded-sm mb-6 text-xl">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-brand-navy mb-4">Core Values</h3>
+                        <ul class="text-gray-600 text-sm space-y-2">
+                            <li><i class="fas fa-check text-brand-gold mr-2"></i> Uncompromising Integrity</li>
+                            <li><i class="fas fa-check text-brand-gold mr-2"></i> Safety Above Margin</li>
+                            <li><i class="fas fa-check text-brand-gold mr-2"></i> Innovative BIM Adaptations</li>
+                            <li><i class="fas fa-check text-brand-gold mr-2"></i> Transparent Supply Systems</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-gold uppercase tracking-[0.2em] text-xs font-bold block mb-2">Our Capabilities</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy">Comprehensive Construction Solutions</h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-brand-lightGray p-8 border-t-4 border-brand-navy hover:border-brand-gold transition duration-300 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-gold text-3xl mb-5"><i class="fas fa-building"></i></div>
+                        <h3 class="font-display text-xl font-bold text-brand-navy mb-3">Commercial Contracting</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Full-scale development of high-rise corporate office facilities, retail malls, and industrial warehouses with robust project lifetimes.</p>
+                    </div>
+                    <a href="#" class="text-sm font-semibold text-brand-navy hover:text-brand-gold inline-flex items-center group">Learn More <i class="fas fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i></a>
+                </div>
+                <div class="bg-brand-lightGray p-8 border-t-4 border-brand-navy hover:border-brand-gold transition duration-300 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-gold text-3xl mb-5"><i class="fas fa-hard-hat"></i></div>
+                        <h3 class="font-display text-xl font-bold text-brand-navy mb-3">Construction Management</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Owner’s representative and full on-site management services, handling logistics, materials acquisition, and subcontractors flawlessly.</p>
+                    </div>
+                    <a href="#" class="text-sm font-semibold text-brand-navy hover:text-brand-gold inline-flex items-center group">Learn More <i class="fas fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i></a>
+                </div>
+                <div class="bg-brand-lightGray p-8 border-t-4 border-brand-navy hover:border-brand-gold transition duration-300 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-gold text-3xl mb-5"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3 class="font-display text-xl font-bold text-brand-navy mb-3">Design-Build Services</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">A unified workflows system managing both architectural planning and structural build processes underneath a single contract banner.</p>
+                    </div>
+                    <a href="#" class="text-sm font-semibold text-brand-navy hover:text-brand-gold inline-flex items-center group">Learn More <i class="fas fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="projects" class="py-20 lg:py-28 bg-brand-charcoal text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <div>
+                    <span class="text-brand-gold uppercase tracking-[0.2em] text-xs font-bold block mb-2">Our Work</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold">Landmarks of Excellence</h2>
+                </div>
+                <a href="#" class="mt-4 md:mt-0 text-brand-gold hover:text-white border border-brand-gold hover:border-white px-6 py-2.5 font-medium text-sm transition duration-300">View Full Gallery</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+                <div class="portfolio-item relative group overflow-hidden bg-brand-navy h-80" data-category="commercial">
+                    <!-- Fix 7: Added loading="lazy" to all portfolio assets -->
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Corporate High-Rise Development" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-70 group-hover:opacity-40">
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                        <span class="text-brand-gold text-xs uppercase tracking-widest font-semibold mb-1">Corporate High-Rise</span>
+                        <h3 class="text-xl font-bold font-display tracking-tight">The Apex Tower</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item relative group overflow-hidden bg-brand-navy h-80" data-category="industrial">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=600&q=80" alt="Infrastructure Transit Hub Development" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-70 group-hover:opacity-40">
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                        <span class="text-brand-gold text-xs uppercase tracking-widest font-semibold mb-1">Infrastructure</span>
+                        <h3 class="text-xl font-bold font-display tracking-tight">Metropolitan Transit Hub</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item relative group overflow-hidden bg-brand-navy h-80" data-category="commercial">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Vanguard Luxury Plaza Retail" class="w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-70 group-hover:opacity-40">
+                    <div class="absolute inset-0 p-6 flex flex-col justify-end bg-gradient-to-t from-black/80 via-black/20 to-transparent">
+                        <span class="text-brand-gold text-xs uppercase tracking-widest font-semibold mb-1">Commercial / Retail</span>
+                        <h3 class="text-xl font-bold font-display tracking-tight">Vanguard Luxury Plaza</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 lg:py-28 bg-brand-lightGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-gold uppercase tracking-[0.2em] text-xs font-bold block mb-2">Client Reviews</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy">What Our Partners Say</h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 shadow-sm border border-gray-100 rounded flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-brand-gold space-x-1 mb-4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 text-sm italic leading-relaxed mb-6">"Anchorpoint managed our 45-story commercial development flawlessly. BIM accuracy was impeccable and delivery occurred two weeks early."</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-brand-navy text-sm">Marcus Sterling</h4>
+                        <span class="text-xs text-gray-400 uppercase tracking-wider">VP, Vertex Development Group</span>
+                    </div>
+                </div>
+                <div class="bg-white p-8 shadow-sm border border-gray-100 rounded flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-brand-gold space-x-1 mb-4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 text-sm italic leading-relaxed mb-6">"Their safety management standards are unparalleled. Not a single incident over 18 months of intensive concrete execution workflows."</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-brand-navy text-sm">Elena Rostova</h4>
+                        <span class="text-xs text-gray-400 uppercase tracking-wider">Director, Metro Transit Board</span>
+                    </div>
+                </div>
+                <div class="bg-white p-8 shadow-sm border border-gray-100 rounded flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-brand-gold space-x-1 mb-4">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 text-sm italic leading-relaxed mb-6">"Unified design-build system saved us millions in logistics management and procurement errors. Highly technical team."</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-brand-navy text-sm">David Vance</h4>
+                        <span class="text-xs text-gray-400 uppercase tracking-wider">Chief Asset Planner, Vanguard Funds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-gold uppercase tracking-[0.2em] text-xs font-bold block mb-2">Questions & Answers</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-navy">Frequently Asked Questions</h2>
+                <div class="w-16 h-1 bg-brand-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-sm">
+                    <button class="w-full text-left p-5 font-display font-bold text-brand-navy flex justify-between items-center bg-brand-lightGray focus:outline-none" onclick="toggleAccordion('faq1')">
+                        <span>What specific commercial niches do you cover?</span>
+                        <i class="fas fa-chevron-down text-xs transition-transform duration-300" id="icon-faq1"></i>
+                    </button>
+                    <div class="hidden p-5 text-sm text-gray-600 leading-relaxed border-t border-gray-200" id="faq1">
+                        We execute top-tier corporate high-rises, logistics industrial warehouses, luxury retail plazas, transit hubs, and specialized commercial infrastructures.
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-sm">
+                    <button class="w-full text-left p-5 font-display font-bold text-brand-navy flex justify-between items-center bg-brand-lightGray focus:outline-none" onclick="toggleAccordion('faq2')">
+                        <span>Are you fully licensed and structural risk bound?</span>
+                        <i class="fas fa-chevron-down text-xs transition-transform duration-300" id="icon-faq2"></i>
+                    </button>
+                    <div class="hidden p-5 text-sm text-gray-600 leading-relaxed border-t border-gray-200" id="faq2">
+                        Yes, Anchorpoint carries high-limit comprehensive asset coverage, complete worker risk liability protection, and performance execution bounds nationwide.
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-sm">
+                    <button class="w-full text-left p-5 font-display font-bold text-brand-navy flex justify-between items-center bg-brand-lightGray focus:outline-none" onclick="toggleAccordion('faq3')">
+                        <span>How does your Design-Build system optimize tracking?</span>
+                        <i class="fas fa-chevron-down text-xs transition-transform duration-300" id="icon-faq3"></i>
+                    </button>
+                    <div class="hidden p-5 text-sm text-gray-600 leading-relaxed border-t border-gray-200" id="faq3">
+                        By integrating architectural concepts directly under our building logistics umbrella, we minimize design changes, control cross-overs, and reduce timeline bottlenecks under a single transparent contract.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-20 lg:py-28 bg-brand-lightGray border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+                
+                <!-- Contact Form Card -->
+                <div class="bg-white p-8 sm:p-10 shadow-lg rounded-sm border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display text-2xl sm:text-3xl font-bold text-brand-navy mb-2">Request an Enterprise Quote</h3>
+                        <p class="text-gray-500 text-sm mb-8">Submit your logistics blueprints or site masterplan parameters for custom evaluation.</p>
+                        
+                        <!-- Fix 2: Functional Demo Form Submit with Alert Interface -->
+                        <form onsubmit="alert('Thank you! Your construction inquiry has been successfully sent to our engineering team. We will contact you soon.'); this.reset(); return false;" class="space-y-5">
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-brand-navy mb-2 tracking-wider">Full Name</label>
+                                <input type="text" required class="w-full bg-brand-lightGray border border-transparent focus:border-brand-gold focus:bg-white outline-none p-3.5 text-sm transition" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-brand-navy mb-2 tracking-wider">Corporate Email Address</label>
+                                <input type="email" required class="w-full bg-brand-lightGray border border-transparent focus:border-brand-gold focus:bg-white outline-none p-3.5 text-sm transition" placeholder="j.doe@vertexgroup.com">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-brand-navy mb-2 tracking-wider">Project Specification Requirements</label>
+                                <textarea required rows="4" class="w-full bg-brand-lightGray border border-transparent focus:border-brand-gold focus:bg-white outline-none p-3.5 text-sm transition resize-none" placeholder="Describe layout criteria, budget thresholds, or target site scheduling..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-brand-navy text-white font-bold text-xs uppercase tracking-widest p-4 hover:bg-brand-gold hover:text-brand-navy transition duration-300">
+                                Send Tender Package
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Google Maps Container -->
+                <div class="w-full min-h-[400px] h-full shadow-lg rounded-sm overflow-hidden bg-gray-200 relative">
+                    <!-- Fix 1: Seamless, Interactive Responsive Google Map View -->
+                    <iframe 
+                        class="w-full h-full grayscale hover:grayscale-0 transition duration-500 border-none"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.891623172413!2d90.375556!3d23.810331!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ4JzM3LjIiTiA5MMKwMjInMzIuMCJF!5e0!3m2!1sen!2sbd!4v1690000000000!5m2!1sen!2sbd"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-charcoal text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+                <div class="md:col-span-2">
+                    <span class="font-display text-xl font-bold tracking-tight text-white">ANCHOR<span class="text-brand-gold">POINT</span></span>
+                    <p class="text-xs mt-2 text-gray-500 max-w-sm">Elite engineering frameworks and structural procurement blueprints driving modern corporate infrastructure worldwide.</p>
+                </div>
+                <div>
+                    <h4 class="text-white text-xs font-bold uppercase tracking-wider mb-3">Enterprise Channels</h4>
+                    <div class="space-y-2 text-sm">
+                        <p class="hover:text-brand-gold transition cursor-pointer">bids@anchorpointcg.com</p>
+                        <p class="hover:text-brand-gold transition cursor-pointer">procurement@anchorpointcg.com</p>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white text-xs font-bold uppercase tracking-wider mb-3">Corporate Logistics</h4>
+                    <p class="text-sm">HQ: +1 (800) 555-0199</p>
+                    <p class="text-sm mt-1">Support: support@anchorpointcg.com</p>
+                </div>
+            </div>
+            <!-- Fix 10: Automatic Footer Year Dynamic Binding System -->
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center text-xs text-gray-600">
+                &copy; <span id="currentYear"></span> Anchorpoint Construction Group. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                menu.classList.add('hidden');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        }
+
+        // Toggle Accordion (FAQ)
+        function toggleAccordion(id) {
+            const element = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (element.classList.contains('hidden')) {
+                element.classList.remove('hidden');
+                if(icon) icon.classList.add('rotate-180');
+            } else {
+                element.classList.add('hidden');
+                if(icon) icon.classList.remove('rotate-180');
+            }
+        }
+
+        // Dynamic Year Update
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
